@@ -375,7 +375,8 @@ html.js-anim .rv.in{opacity:1;transform:none}
 .leader-card p{color:#DCE6D9;max-width:680px;font-size:15.5px;line-height:1.7}
 
 /* Spec tables & FAQ accordion (shared for product pages) */
-.spec-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.spec-wrap{overflow-x:auto;min-width:0;max-width:100%;border:1px solid var(--line);border-radius:12px;background:var(--card)}
+.split>*{min-width:0}
 .spec-table{width:100%;border-collapse:collapse;font-size:14.5px;text-align:left}
 .spec-table th,.spec-table td{padding:14px 18px;border-bottom:1px solid var(--line)}
 .spec-table th{background:var(--sage);color:var(--heading);font:600 13px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase}

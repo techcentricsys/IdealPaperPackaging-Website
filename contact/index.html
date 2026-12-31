@@ -1,4 +1,17 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Contact | Ideal Paper Packaging</title><meta name="description" content="Contact Ideal Paper Packaging in Sheikhupura for paper, corrugated board and carton enquiries."><link rel="canonical" href="https://idealpaperpackaging.com/contact/"><link rel="icon" href="/favicon.png"><link rel="stylesheet" href="/css/style.css"></head><body><header>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact | Ideal Paper Packaging</title>
+<meta name="description" content="Contact Ideal Paper Packaging in Sheikhupura for paper, corrugated board and carton enquiries.">
+<link rel="canonical" href="https://idealpaperpackaging.com/contact/">
+<link rel="icon" href="../favicon.png">
+<link rel="preload" href="../fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+<header>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
   <div class="wrap">
     <a class="logo" href="/" aria-label="Ideal Paper Packaging home">
@@ -30,32 +43,19 @@
     </div>
   </div>
 </header>
-
-<main><div class="phero"><div class="wrap"><div class="eyebrow">Contact</div><h1>Let’s talk about your paper requirement.</h1></div></div><section class=""><div class="wrap"><div class="split top"><div><h2>Visit or write to us</h2><p><b>Address</b><br>31 KM Lahore Rd, Sheikhupura, Pakistan</p><p><b>Phone and WhatsApp</b><br><a href="tel:+923294095098">+92 329 4095098</a></p><p><b>Email</b><br><a href="mailto:info@idealpaperpackaging.com">info@idealpaperpackaging.com</a></p><p><b>Hours</b><br>Contact our team by phone or WhatsApp to discuss your requirement.</p></div><div><h2>Send an enquiry</h2><form id="f" class="form"><label>Name *<input name="n" autocomplete="name" required></label><label>Company<input name="c"></label><label>Phone<input name="p" type="tel"></label><label>Business email *<input name="e" type="email" autocomplete="email" required></label>
+<main>
+<div class="phero"><div class="wrap"><div class="eyebrow">Contact us</div><h1>Let’s talk about your requirement.</h1><p class="page-lede">Direct enquiries for kraft paper, test liner, paper reels, and printed corrugated cartons.</p></div></div><section><div class="wrap split top"><div><div class="label">Reach our plant</div><h2>Visit or write to us.</h2><div class="values-grid" style="grid-template-columns:1fr;margin-top:16px"><div class="value-card"><h3>Address</h3><p><a href="https://maps.google.com/?q=31+KM+Lahore+Rd+Sheikhupura+Pakistan" target="_blank" rel="noopener noreferrer">31 KM Lahore Rd, Sheikhupura, Pakistan &rarr;</a></p></div><div class="value-card"><h3>Phone &amp; WhatsApp</h3><p><a href="tel:+923294095098">+92 329 4095098</a> &middot; <a href="https://wa.me/923294095098" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></p></div><div class="value-card"><h3>Email</h3><p><a href="mailto:info@idealpaperpackaging.com">info@idealpaperpackaging.com</a></p></div><div class="value-card"><h3>Office hours</h3><p>Call or message us on WhatsApp and our team will confirm current office and response hours.</p></div></div></div><div><div class="label">Direct enquiry</div><h2>Send an enquiry.</h2><form id="f" class="form">
+<label>Name *<input name="n" required autocomplete="name"></label>
+<label>Company<input name="c" autocomplete="organization"></label>
+<label>Phone<input name="p" type="tel" autocomplete="tel"></label>
+<label>Business email *<input name="e" type="email" required autocomplete="email"></label>
 <label>Product interest<select name="i"><option>Kraft / Craft Paper</option><option>Test Liner</option><option>Paper Reels / Jumbo Rolls</option><option>Corrugated Packaging</option><option>Other Paper Products</option></select></label>
-<label>How can we help? *<textarea name="m" rows="5" required></textarea></label><button class="btn" type="submit">Continue to WhatsApp</button>
-<small>WhatsApp opens with your message for you to review and send. Your details are not submitted to this website. Please do not include confidential information.</small></form>
-<script>
-const enquiryForm = document.getElementById('f');
-enquiryForm.addEventListener('submit', (event) => {
-  event.preventDefault();
-  if (!enquiryForm.reportValidity()) return;
-
-  const fields = new FormData(enquiryForm);
-  const value = (name) => String(fields.get(name) || '').trim();
-  const lines = [
-    `Hello, I am ${value('n')}.`,
-    value('c') && `Company: ${value('c')}`,
-    `Product interest: ${value('i')}`,
-    `Email: ${value('e')}`,
-    value('p') && `Phone: ${value('p')}`,
-    `Requirement: ${value('m')}`,
-  ].filter(Boolean);
-  const message = encodeURIComponent(lines.join('\n'));
-  window.open(`https://wa.me/923294095098?text=${message}`, '_blank', 'noopener,noreferrer');
-});
-</script></div></div></div></section></main>
-
+<label>How can we help? *<textarea name="m" rows="5" required placeholder="Share grade, dimensions, quantity, printing needs, and delivery city..."></textarea></label>
+<button class="btn" type="submit">Continue to WhatsApp</button>
+<small>WhatsApp opens with your message ready for you to review and send. Your details are not stored on this website.</small>
+</form>
+<script>document.getElementById('f').addEventListener('submit',function(e){e.preventDefault();const d=new FormData(this),g=k=>(d.get(k)||'-').toString().trim()||'-';window.open('https://wa.me/923294095098?text='+encodeURIComponent(`Hello, I am ${g('n')} (${g('c')}).\nInterest: ${g('i')}\nEmail: ${g('e')} | Phone: ${g('p')}\n${g('m')}`),'_blank','noopener,noreferrer');});</script></div></div></section>
+</main>
 <footer>
   <div class="wrap">
     <div class="footer-brand">
@@ -72,6 +72,8 @@ enquiryForm.addEventListener('submit', (event) => {
       <a href="/about/">About us</a>
       <a href="/capabilities/">Capabilities</a>
       <a href="/quality/">Quality</a>
+      <a href="/why-us/">Why us</a>
+      <a href="/news/">News &amp; guides</a>
       <a href="/careers/">Careers</a>
     </nav>
     <nav class="footer-col" aria-label="Products and resources">
@@ -99,7 +101,6 @@ enquiryForm.addEventListener('submit', (event) => {
     </div>
   </div>
 </footer>
-
-<script src="/js/main.js"></script>
+<script src="../js/main.js"></script>
 </body>
 </html>
