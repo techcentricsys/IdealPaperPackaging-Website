@@ -61,6 +61,13 @@ if (header) {
   addEventListener('scroll', () => header.classList.toggle('stuck', scrollY > 8), { passive: true });
 }
 
+document.querySelectorAll('.back-top').forEach((link) => {
+  link.addEventListener('click', (event) => {
+    event.preventDefault();
+    window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  });
+});
+
 // Accessible home-page image carousel. Autoplay is disabled for reduced motion.
 const slider = document.querySelector('[data-hero-slider]');
 if (slider) {
@@ -87,7 +94,15 @@ if (slider) {
     stop();
     if (!reducedMotion.matches && !document.hidden) timer = setInterval(() => showSlide(current + 1), 6000);
   };
-  dots.forEach((dot, i) => dot.addEventListener('click', () => { showSlide(i); start(); }));
+  dots.forEach((dot, i) => dot.addEventListener('click', () => {
+    const target = Number(dot.dataset.slideTo ?? i);
+    showSlide(Number.isFinite(target) ? target : i);
+    start();
+  }));
+  slider.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowRight') { showSlide(current + 1); start(); }
+    if (event.key === 'ArrowLeft') { showSlide(current - 1); start(); }
+  });
   slider.addEventListener('mouseenter', stop);
   slider.addEventListener('mouseleave', start);
   slider.addEventListener('focusin', stop);
