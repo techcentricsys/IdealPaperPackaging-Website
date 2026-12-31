@@ -72,7 +72,6 @@ document.querySelectorAll('.back-top').forEach((link) => {
 const slider = document.querySelector('[data-hero-slider]');
 if (slider) {
   const slides = [...slider.querySelectorAll('.hero-slide')];
-  const dots = [...slider.querySelectorAll('[data-slide-to]')];
   const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
   let current = 0;
   let timer;
@@ -84,21 +83,12 @@ if (slider) {
       slide.setAttribute('aria-hidden', String(!active));
       slide.inert = !active;
     });
-    dots.forEach((dot, i) => {
-      dot.setAttribute('aria-current', String(i === current));
-      dot.setAttribute('aria-label', `Show slide ${i + 1} of ${slides.length}`);
-    });
   };
   const stop = () => { clearInterval(timer); timer = undefined; };
   const start = () => {
     stop();
     if (!reducedMotion.matches && !document.hidden) timer = setInterval(() => showSlide(current + 1), 6000);
   };
-  dots.forEach((dot, i) => dot.addEventListener('click', () => {
-    const target = Number(dot.dataset.slideTo ?? i);
-    showSlide(Number.isFinite(target) ? target : i);
-    start();
-  }));
   slider.addEventListener('keydown', (event) => {
     if (event.key === 'ArrowRight') { showSlide(current + 1); start(); }
     if (event.key === 'ArrowLeft') { showSlide(current - 1); start(); }
