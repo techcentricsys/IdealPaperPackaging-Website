@@ -1,3 +1,5 @@
+<p align="center"><img src="images/logo.svg" alt="Ideal Paper Packaging logo" width="360"></p>
+
 # Ideal Paper Packaging
 
 Official repository for **[Ideal Paper Packaging](https://idealpaperpackaging.com)**, a static web platform showcasing customized paper packaging products and eco-friendly manufacturing solutions.
