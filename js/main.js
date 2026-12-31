@@ -24,7 +24,6 @@ const setTheme = (theme) => {
     const next = theme === 'dark' ? 'light' : 'dark';
     themeToggle.setAttribute('aria-label', `Switch to ${next} mode`);
     themeToggle.setAttribute('title', `Switch to ${next} mode`);
-    themeToggle.innerHTML = theme === 'dark' ? '<span aria-hidden="true">☀</span>' : '<span aria-hidden="true">◐</span>';
   }
 };
 setTheme(storedTheme || preferredTheme);
@@ -88,8 +87,6 @@ if (slider) {
     stop();
     if (!reducedMotion.matches && !document.hidden) timer = setInterval(() => showSlide(current + 1), 6000);
   };
-  slider.querySelector('[data-slide-prev]')?.addEventListener('click', () => { showSlide(current - 1); start(); });
-  slider.querySelector('[data-slide-next]')?.addEventListener('click', () => { showSlide(current + 1); start(); });
   dots.forEach((dot, i) => dot.addEventListener('click', () => { showSlide(i); start(); }));
   slider.addEventListener('mouseenter', stop);
   slider.addEventListener('mouseleave', start);
@@ -119,7 +116,7 @@ if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObse
     });
   }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
 
-  document.querySelectorAll('.head,.card,.step,.more,.split>div,.gal figure,.cta .wrap>*,.strip span,.phero .wrap>*')
+  document.querySelectorAll('.head,.card,.step,.more,.split>div,.gal figure,.cta .wrap>*,.phero .wrap>*')
     .forEach((element, index) => {
       element.style.animationDelay = `${Math.min(index, 5) * 90}ms`;
       element.classList.add('rv');

@@ -7,6 +7,7 @@
 <meta name="description" content="Ideal Fluting &amp; Craft Paper (Pvt) Ltd in Sheikhupura supplies kraft paper, test liner, paper reels and printed corrugated packaging to buyers in Pakistan and abroad.">
 <link rel="icon" href="favicon.png">
 <link rel="preload" href="fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/optimized/hero-bg.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -15,21 +16,38 @@
   <div class="wrap">
     <a class="logo" href="/" aria-label="Ideal Paper Packaging home">
       <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="7" fill="#D98E3A"/><path d="M17 7l10 5-10 5-10-5zM7 17l10 5 10-5M7 22l10 5 10-5" fill="none" stroke="#142F25" stroke-width="2.2" stroke-linejoin="round"/></svg>
-      <span>IDEALPAPER<small>PACKAGING &middot; PAKISTAN</small></span>
+      <span class="logo-text">IDEALPAPER<small>PACKAGING &middot; PAKISTAN</small></span>
     </a>
-      <button class="theme-toggle" type="button" aria-label="Switch colour mode" title="Switch colour mode"><span aria-hidden="true">◐</span></button>
-    <button class="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">&#9776;</button>
-    <nav id="nav">
-      <a href="/" aria-current="page">Home</a><a href="/about/">About</a><a href="/products/">Products</a><a href="/capabilities/">Capabilities</a><a href="/quality/">Quality</a><a href="/industries/">Industries</a><a href="/gallery/">Gallery</a><a href="/careers/">Careers</a><a href="/contact/">Contact us</a>
-      <a class="btn" href="/contact/">Request a quote</a>
+    <nav id="nav" aria-label="Primary navigation">
+      <a href="/" aria-current="page">Home</a>
+      <a href="/about/">About</a>
+      <a href="/products/">Products</a>
+      <a href="/capabilities/">Capabilities</a>
+      <a href="/quality/">Quality</a>
+      <a href="/industries/">Industries</a>
+      <a href="/gallery/">Gallery</a>
+      <a href="/careers/">Careers</a>
+      <a href="/contact/">Contact</a>
+      <a class="btn nav-cta-mobile" href="/contact/">Request a quote</a>
     </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch colour mode" title="Switch colour mode">
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <a class="btn nav-cta-desktop" href="/contact/">Request a quote</a>
+      <button class="menu" type="button" aria-label="Open navigation" aria-controls="nav" aria-expanded="false">
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
 <main>
   <section class="hero home-hero hero-slider" data-hero-slider aria-roledescription="carousel" aria-label="Ideal Paper Packaging">
     <div class="hero-slides">
-      <article class="hero-slide is-active" style="--slide-image:url('images/optimized/plant-1.webp')" aria-roledescription="slide" aria-label="1 of 3">
+      <article class="hero-slide is-active" style="--slide-image:url('images/optimized/hero-bg.webp')" aria-roledescription="slide" aria-label="1 of 3">
         <div class="wrap"><div class="eyebrow">Ideal Fluting &amp; Craft Paper (Pvt) Ltd &middot; Sheikhupura</div><h1>Paper for what comes next.</h1><p>Paper products and packaging material for the people who make, move and protect what matters.</p><div class="hero-actions"><a class="btn" href="/products/">Explore our products</a><a class="btn ghost" href="/about/">Get to know us</a></div></div>
       </article>
       <article class="hero-slide" style="--slide-image:url('images/carton-apple.jpg')" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true" inert>
@@ -39,13 +57,26 @@
         <div class="wrap"><div class="eyebrow">Paper supply from Sheikhupura</div><h1>Built for the work behind every package.</h1><p>Tell us about your application, paper grade and delivery requirements.</p><div class="hero-actions"><a class="btn" href="/contact/">Talk to our team</a><a class="btn ghost" href="/about/">Get to know us</a></div></div>
       </article>
     </div>
-    <button class="slider-arrow slider-prev" type="button" data-slide-prev aria-label="Previous slide">&#8249;</button>
-    <button class="slider-arrow slider-next" type="button" data-slide-next aria-label="Next slide">&#8250;</button>
     <div class="slider-dots" role="group" aria-label="Choose a slide"><button type="button" data-slide-to aria-current="true" aria-label="Show slide 1"></button><button type="button" data-slide-to aria-current="false" aria-label="Show slide 2"></button><button type="button" data-slide-to aria-current="false" aria-label="Show slide 3"></button></div>
   </section>
 
   <div class="strip" aria-label="What you can expect">
-    <div class="wrap"><span>Pakistan roots, export enquiries welcome</span><span>Paper grades for packaging needs</span><span>Specifications confirmed with every enquiry</span><span>Direct, responsive business contact</span></div>
+    <div class="strip-marquee">
+      <div class="strip-track">
+        <div class="strip-group">
+          <span>Pakistan roots, export enquiries welcome</span>
+          <span>Paper grades for packaging needs</span>
+          <span>Specifications confirmed with every enquiry</span>
+          <span>Direct, responsive business contact</span>
+        </div>
+        <div class="strip-group" aria-hidden="true">
+          <span>Pakistan roots, export enquiries welcome</span>
+          <span>Paper grades for packaging needs</span>
+          <span>Specifications confirmed with every enquiry</span>
+          <span>Direct, responsive business contact</span>
+        </div>
+      </div>
+    </div>
   </div>
 
   <section class="home-products">
