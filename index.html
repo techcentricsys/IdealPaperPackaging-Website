@@ -7,92 +7,259 @@
 <meta name="description" content="Ideal Fluting &amp; Craft Paper (Pvt) Ltd in Sheikhupura supplies kraft paper, test liner, paper reels and printed corrugated packaging to buyers in Pakistan and abroad.">
 <link rel="icon" href="favicon.png">
 <link rel="preload" href="fonts/archivo-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="images/optimized/hero-bg.webp" as="image" type="image/webp">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 <header>
+  <div class="scroll-progress" aria-hidden="true"><span></span></div>
   <div class="wrap">
     <a class="logo" href="/" aria-label="Ideal Paper Packaging home">
       <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="7" fill="#D98E3A"/><path d="M17 7l10 5-10 5-10-5zM7 17l10 5 10-5M7 22l10 5 10-5" fill="none" stroke="#142F25" stroke-width="2.2" stroke-linejoin="round"/></svg>
-      <span>IDEALPAPER<small>PACKAGING &middot; PAKISTAN</small></span>
+      <span class="logo-text">IDEALPAPER<small>PACKAGING &middot; PAKISTAN</small></span>
     </a>
-    <button class="menu" aria-label="Toggle navigation" aria-controls="nav" aria-expanded="false">&#9776;</button>
-    <nav id="nav">
-      <a href="/" aria-current="page">Home</a><a href="/about/">About</a><a href="/products/">Products</a><a href="/capabilities/">Capabilities</a><a href="/quality/">Quality</a><a href="/industries/">Industries</a><a href="/gallery/">Gallery</a><a href="/careers/">Careers</a><a href="/contact/">Contact us</a>
-      <a class="btn" href="/contact/">Request a quote</a>
+    <nav id="nav" aria-label="Primary navigation">
+      <a href="/" aria-current="page">Home</a>
+      <a href="/about/">About</a>
+      <a href="/products/">Products</a>
+      <a href="/capabilities/">Capabilities</a>
+      <a href="/quality/">Quality</a>
+      <a href="/industries/">Industries</a>
+      <a href="/gallery/">Gallery</a>
+      <a href="/careers/">Careers</a>
+      <a href="/contact/">Contact</a>
+      <a class="btn nav-cta-mobile" href="/contact/">Request a quote</a>
     </nav>
+    <div class="header-actions">
+      <button class="theme-toggle" type="button" aria-label="Switch colour mode" title="Switch colour mode">
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M4.93 4.93l1.41 1.41m11.32 11.32 1.41 1.41M2 12h2m16 0h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+      </button>
+      <a class="btn nav-cta-desktop" href="/contact/">Request a quote</a>
+      <button class="menu" type="button" aria-label="Open navigation" aria-controls="nav" aria-expanded="false">
+        <svg class="icon-menu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon-close" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
   </div>
 </header>
 
 <main>
-  <section class="hero home-hero">
-    <div class="wrap">
-      <div class="eyebrow">Ideal Fluting &amp; Craft Paper (Pvt) Ltd &middot; Sheikhupura</div>
-      <h1>Paper for what comes next.</h1>
-      <p>Paper products and packaging material for the people who make, move and protect what matters.</p>
-      <div class="hero-actions"><a class="btn" href="/products/">Explore our products</a><a class="btn ghost" href="/about/">Get to know us</a></div>
+  <!-- 1. Hero Text Slider over Fixed Background -->
+  <section class="hero home-hero hero-slider" data-hero-slider aria-roledescription="carousel" aria-label="Ideal Paper Packaging">
+    <div class="hero-slides">
+      <article class="hero-slide is-active" aria-roledescription="slide" aria-label="1 of 3">
+        <div class="wrap"><div class="eyebrow">Ideal Fluting &amp; Craft Paper (Pvt) Ltd &middot; Sheikhupura</div><h1>Paper for what comes next.</h1><p>Paper products and packaging material for the people who make, move and protect what matters.</p><div class="hero-actions"><a class="btn" href="/products/">Explore our products</a><a class="btn ghost" href="/about/">Get to know us</a></div></div>
+      </article>
+      <article class="hero-slide" aria-roledescription="slide" aria-label="2 of 3" aria-hidden="true" inert>
+        <div class="wrap"><div class="eyebrow">Printed corrugated cartons</div><h1>Packaging made for the journey.</h1><p>Explore printed cartons and corrugated packaging for produce and business needs.</p><div class="hero-actions"><a class="btn" href="/products/corrugated-packaging/">Explore cartons</a><a class="btn ghost" href="/gallery/">View the gallery</a></div></div>
+      </article>
+      <article class="hero-slide" aria-roledescription="slide" aria-label="3 of 3" aria-hidden="true" inert>
+        <div class="wrap"><div class="eyebrow">Paper supply from Sheikhupura</div><h1>Built for the work behind every package.</h1><p>Tell us about your application, paper grade and delivery requirements for a direct quote.</p><div class="hero-actions"><a class="btn" href="/contact/">Talk to our team</a><a class="btn ghost" href="/capabilities/">See our line</a></div></div>
+      </article>
     </div>
   </section>
 
+  <!-- 2. Running Marquee Strip -->
   <div class="strip" aria-label="What you can expect">
-    <div class="wrap"><span>Pakistan roots, export enquiries welcome</span><span>Paper grades for packaging needs</span><span>Specifications confirmed with every enquiry</span><span>Direct, responsive business contact</span></div>
+    <div class="strip-marquee">
+      <div class="strip-track">
+        <div class="strip-group">
+          <span>Pakistan roots, export enquiries welcome</span>
+          <span>Paper grades for packaging needs</span>
+          <span>Specifications confirmed with every enquiry</span>
+          <span>Direct, responsive business contact</span>
+        </div>
+        <div class="strip-group" aria-hidden="true">
+          <span>Pakistan roots, export enquiries welcome</span>
+          <span>Paper grades for packaging needs</span>
+          <span>Specifications confirmed with every enquiry</span>
+          <span>Direct, responsive business contact</span>
+        </div>
+      </div>
+    </div>
   </div>
 
-  <section class="home-products">
+  <!-- 3. Key Strengths -->
+  <section class="home-strengths">
     <div class="wrap">
-      <div class="head"><div class="label">What we offer</div><h2>Paper products for practical work.</h2><p>Explore paper grades and packaging categories for converting, box manufacturing and protection in transit.</p></div>
+      <div class="head"><div class="label">Why businesses choose us</div><h2>Practical paper supply built on clarity.</h2><p>Every order starts with the right grade, honest specifications, and direct communication with our plant team.</p></div>
+      <div class="strengths-grid">
+        <article class="strength-card">
+          <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4.5-3 8-7 9-4-1-7-4.5-7-9V7l7-4Z"/><path d="m9 12 2 2 4-4"/></svg></div>
+          <h3>Checked Quality</h3>
+          <p>Paper samples and production runs are reviewed on testing instruments so specifications match what you ordered.</p>
+        </article>
+        <article class="strength-card">
+          <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M9 4v16"/></svg></div>
+          <h3>Tailored Formats</h3>
+          <p>Reels, sheets, and printed corrugated cartons configured around your application, size, and transit requirements.</p>
+        </article>
+        <article class="strength-card">
+          <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 17l6-6 4 4 6-8"/><path d="M14 7h6v6"/></svg></div>
+          <h3>In-House Line</h3>
+          <p>Corrugating, printing, slotting, folding, and gluing happen under one roof at our Sheikhupura facility.</p>
+        </article>
+        <article class="strength-card">
+          <div class="icon-badge" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/></svg></div>
+          <h3>Direct Contact</h3>
+          <p>Clear specification discussions and responsive replies via phone, email, or WhatsApp for local and export buyers.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. About Preview -->
+  <section class="alt home-story">
+    <div class="wrap split">
+      <div class="story-photo"><img src="images/optimized/plant-1.webp" alt="Corrugator and production line inside the Ideal Paper factory" loading="lazy"></div>
+      <div><div class="label">About our company</div><h2>Built for the work behind every package.</h2><p>Ideal Fluting &amp; Craft Paper (Private) Limited serves businesses looking for dependable paper supply and a clear, direct conversation about their requirements.</p><p>Based at 31 KM Lahore Rd, Sheikhupura, we welcome enquiries from across Pakistan and from buyers exploring export supply. We start by understanding the use, grade, and delivery needs before confirming every detail.</p><ul class="tick"><li>Responsive product enquiries</li><li>Clear specification discussions</li><li>Local and export market focus</li></ul><a class="text-link" href="/about/">More about Ideal Paper &rarr;</a></div>
+    </div>
+  </section>
+
+  <!-- 5. Mission & Vision -->
+  <section class="home-mv">
+    <div class="wrap">
+      <div class="mv-grid">
+        <article class="mv-card">
+          <div class="label">Our mission</div>
+          <h3>Dependable paper &amp; packaging, confirmed clearly.</h3>
+          <p>To supply practical kraft paper, test liner, reels, and corrugated packaging that meet agreed specifications—backed by honest communication, careful production, and consistent responsiveness for every buyer.</p>
+        </article>
+        <article class="mv-card is-dark">
+          <div class="label">Our vision</div>
+          <h3>A trusted partner for local &amp; export trade.</h3>
+          <p>To grow from our Sheikhupura manufacturing base into a preferred paper and corrugated packaging supplier known for steady quality, responsible resource use, and long-term business relationships.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Products -->
+  <section class="alt home-products">
+    <div class="wrap">
+      <div class="head-row">
+        <div class="head"><div class="label">What we offer</div><h2>Paper products for practical work.</h2><p>Explore paper grades and packaging categories for converting, box manufacturing, and protection in transit.</p></div>
+        <a class="text-link" href="/products/">View all products &rarr;</a>
+      </div>
       <div class="cards c5">
         <a class="card" href="/products/kraft-paper/"><img src="images/optimized/plant-2.webp" alt="Kraft paper reels stacked in the factory" loading="lazy"><div><h3>Kraft / Craft Paper</h3><p>Versatile paper for everyday converting and packaging needs.</p><b>View details &rarr;</b></div></a>
         <a class="card" href="/products/test-liner/"><img src="images/optimized/plant-5.webp" alt="Paper reels at the corrugator" loading="lazy"><div><h3>Test Liner</h3><p>Liner paper for corrugated board and box manufacturing.</p><b>View details &rarr;</b></div></a>
         <a class="card" href="/products/paper-reels/"><img src="images/optimized/plant-2.webp" alt="Large paper reels in the factory" loading="lazy"><div><h3>Paper Reels / Jumbo Rolls</h3><p>Roll formats for efficient handling and downstream conversion.</p><b>View details &rarr;</b></div></a>
-        <a class="card" href="/products/corrugated-packaging/"><img src="images/optimized/plant-4.webp" alt="Stacks of corrugated sheets ready for dispatch" loading="lazy"><div><h3>Corrugated Packaging</h3><p>Packaging material and solutions for protection in transit.</p><b>View details &rarr;</b></div></a>
+        <a class="card" href="/products/corrugated-packaging/"><img src="images/optimized/plant-4.webp" alt="Stacks of corrugated sheets ready for dispatch" loading="lazy"><div><h3>Corrugated Packaging</h3><p>Packaging material and printed cartons for transit protection.</p><b>View details &rarr;</b></div></a>
         <a class="card card-text" href="/products/other-paper-products/"><div><span class="card-mark" aria-hidden="true">+</span><h3>Other Paper Products</h3><p>Tell us what you need and we’ll help identify a suitable route.</p><b>View details &rarr;</b></div></a>
       </div>
-      <div class="more"><span><b>Looking for a specific grade or carton?</b><br>Share your application, dimensions and quantity with our team.</span><a class="text-link" href="/contact/">Discuss your requirements &rarr;</a></div>
+      <div class="more"><span><b>Looking for a specific grade or carton?</b><br>Share your application, dimensions, and quantity with our team.</span><a class="text-link" href="/contact/">Discuss your requirements &rarr;</a></div>
     </div>
   </section>
 
-  <section class="alt home-story">
-    <div class="wrap split">
-      <div class="story-photo"><img src="images/optimized/plant-1.webp" alt="Corrugator and production line inside the Ideal Paper factory" loading="lazy"></div>
-      <div><div class="label">Rooted in industry</div><h2>Built for the work behind every package.</h2><p>Ideal Fluting &amp; Craft Paper (Private) Limited serves businesses looking for dependable paper supply and a clear, direct conversation about their requirements.</p><p>Based at 31 KM Lahore Rd, Sheikhupura, we welcome enquiries from across Pakistan and from buyers exploring export supply. We start by understanding the use, grade and delivery needs.</p><ul class="tick"><li>Responsive product enquiries</li><li>Clear specification discussions</li><li>Local and export market focus</li></ul><a class="text-link" href="/about/">About Ideal Paper &rarr;</a></div>
-    </div>
-  </section>
-
-  <section class="production-preview">
+  <!-- 7. Industries -->
+  <section class="home-industries">
     <div class="wrap">
-      <div class="head"><div class="label">From reel to dispatch</div><h2>Made on our production line.</h2><p>A quick look at the stages shown across our factory.</p></div>
-      <div class="steps process-steps">
-        <div class="step"><img src="images/optimized/plant-2.webp" alt="Paper reels in stock" loading="lazy"><h3>Paper reels</h3></div>
-        <div class="step"><img src="images/optimized/plant-3.webp" alt="Corrugating equipment" loading="lazy"><h3>Corrugating</h3></div>
-        <div class="step"><img src="images/optimized/plant-9.webp" alt="Printing and slotting line" loading="lazy"><h3>Printing</h3></div>
-        <div class="step"><img src="images/optimized/plant-6.webp" alt="Folding and gluing equipment" loading="lazy"><h3>Folding &amp; gluing</h3></div>
-        <div class="step"><img src="images/optimized/plant-4.webp" alt="Finished sheets prepared for dispatch" loading="lazy"><h3>Dispatch</h3></div>
+      <div class="head-row">
+        <div class="head"><div class="label">Who we serve</div><h2>Supporting industries that move real goods.</h2><p>From box makers to fresh produce exporters, we supply materials built for handling, stacking, and transit.</p></div>
+        <a class="text-link" href="/industries/">Explore industries &rarr;</a>
+      </div>
+      <div class="industries-grid">
+        <article class="industry-card"><h3>Box Makers &amp; Corrugators</h3><p>Test liner, fluting, and paper reels prepared for reliable board conversion and box runs.</p></article>
+        <article class="industry-card"><h3>Converters &amp; Printers</h3><p>Consistent kraft and craft roll formats suited for everyday packaging and downstream converting.</p></article>
+        <article class="industry-card"><h3>Fresh Produce Packers</h3><p>Printed corrugated cartons tailored for fruit such as apples, guavas, apricots, and persimmons.</p></article>
+        <article class="industry-card"><h3>Distribution &amp; Export</h3><p>Protective corrugated packaging designed to keep shipments secure across local and export routes.</p></article>
       </div>
     </div>
   </section>
 
-  <section class="home-work alt">
+  <!-- 8. Services / Capabilities -->
+  <section class="alt home-services">
+    <div class="wrap">
+      <div class="head-row">
+        <div class="head"><div class="label">Capabilities &amp; services</div><h2>From raw reel to ready-to-dispatch carton.</h2><p>Core production capabilities run directly on our Sheikhupura plant floor.</p></div>
+        <a class="text-link" href="/capabilities/">See full line &rarr;</a>
+      </div>
+      <div class="services-grid">
+        <article class="service-card"><span class="service-num">01</span><h3>Corrugating</h3><p>Board formation on our corrugating line feeding downstream slotting and printing orders.</p></article>
+        <article class="service-card"><span class="service-num">02</span><h3>Printing &amp; Slotting</h3><p>Clean carton printing and slotting with line-level counting for dependable order control.</p></article>
+        <article class="service-card"><span class="service-num">03</span><h3>Folding &amp; Gluing</h3><p>Automated folder-gluer finishing for consistent carton geometry and stacking strength.</p></article>
+        <article class="service-card"><span class="service-num">04</span><h3>Lab &amp; Spec Checks</h3><p>Sample checking on testing instruments so agreed specifications are verified before dispatch.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. How We Work -->
+  <section class="home-work">
     <div class="wrap">
       <div class="head"><div class="label">How we work</div><h2>A straightforward path from need to supply.</h2><p>Start with your application. We’ll clarify the product, share confirmed specifications, and align on the next step.</p></div>
       <div class="workflow">
-        <article class="workflow-card"><span>01</span><h3>Tell us your requirement</h3><p>Share intended use, preferred grade, roll or sheet details, quantity and destination.</p></article>
-        <article class="workflow-card"><span>02</span><h3>Confirm the details</h3><p>We review availability and clarify technical and commercial details with you.</p></article>
-        <article class="workflow-card"><span>03</span><h3>Move forward</h3><p>Agreed product, order and delivery details are confirmed before supply.</p></article>
+        <article class="workflow-card"><span>01</span><h3>Tell us your requirement</h3><p>Share intended use, preferred grade, roll or sheet details, quantity, and destination.</p></article>
+        <article class="workflow-card"><span>02</span><h3>Confirm the details</h3><p>We review availability and clarify technical and commercial details directly with you.</p></article>
+        <article class="workflow-card"><span>03</span><h3>Produce &amp; dispatch</h3><p>Agreed product, order, and delivery details are confirmed before supply leaves our plant.</p></article>
       </div>
     </div>
   </section>
 
-  <section class="cta home-cta"><div class="wrap"><div class="label">Let’s discuss your requirement</div><h2>Looking for the right paper supply?</h2><p>Tell us what you’re making and where it needs to go.</p><a class="btn" href="/contact/">Talk to our team</a></div></section>
+  <!-- 10. Gallery Preview -->
+  <section class="alt home-gallery">
+    <div class="wrap">
+      <div class="head-row">
+        <div class="head"><div class="label">Inside our plant</div><h2>Real photos from the production floor.</h2><p>A closer look at our reels, machinery, and printed corrugated cartons.</p></div>
+        <a class="text-link" href="/gallery/">View full gallery &rarr;</a>
+      </div>
+      <div class="gallery-grid">
+        <figure class="gallery-item"><img src="images/optimized/plant-2.webp" alt="Kraft paper reels stored inside the factory" loading="lazy"><figcaption>Paper reels in stock</figcaption></figure>
+        <figure class="gallery-item"><img src="images/optimized/plant-3.webp" alt="Corrugating line equipment" loading="lazy"><figcaption>Corrugating line</figcaption></figure>
+        <figure class="gallery-item"><img src="images/optimized/plant-9.webp" alt="Printing and slotting equipment" loading="lazy"><figcaption>Printing &amp; slotting</figcaption></figure>
+        <figure class="gallery-item"><img src="images/carton-apple.jpg" alt="Printed corrugated apple cartons" loading="lazy"><figcaption>Printed produce cartons</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. Contact CTA -->
+  <section class="cta home-cta"><div class="wrap"><div class="label">Let’s discuss your requirement</div><h2>Looking for the right paper supply?</h2><p>Tell us what you’re making, the specs you need, and where it needs to go.</p><a class="btn" href="/contact/">Talk to our team</a></div></section>
 </main>
 
 <footer>
   <div class="wrap">
-    <div><a class="logo" href="/" style="color:#fff">IDEALPAPER<small>PACKAGING &middot; PAKISTAN</small></a><p style="margin-top:14px;max-width:320px">Paper products and corrugated packaging for businesses in Pakistan and export markets.</p></div>
-    <div><h4>Explore</h4><a href="/about/">About</a><a href="/products/">Products</a><a href="/capabilities/">Capabilities</a><a href="/quality/">Quality</a></div>
-    <div><h4>Resources</h4><a href="/industries/">Industries</a><a href="/gallery/">Gallery</a><a href="/careers/">Careers</a><a href="/privacy-policy/">Privacy policy</a></div>
-    <div><h4>Get in touch</h4><p>31 KM Lahore Rd<br>Sheikhupura, Pakistan</p><a href="tel:+923294095098">+92 329 4095098</a><a href="mailto:info@idealpaperpackaging.com">info@idealpaperpackaging.com</a></div>
-    <div class="copy">&copy; 2026 Ideal Fluting &amp; Craft Paper (Private) Limited</div>
+    <div class="footer-brand">
+      <a class="logo" href="/" aria-label="Ideal Paper Packaging home">
+        <svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="7" fill="#D98E3A"/><path d="M17 7l10 5-10 5-10-5zM7 17l10 5 10-5M7 22l10 5 10-5" fill="none" stroke="#142F25" stroke-width="2.2" stroke-linejoin="round"/></svg>
+        <span class="logo-text">IDEALPAPER<small>PACKAGING &middot; PAKISTAN</small></span>
+      </a>
+      <p>Ideal Fluting &amp; Craft Paper (Private) Limited — supplying kraft paper, test liner, paper reels and printed corrugated packaging across Pakistan and export markets.</p>
+      <a class="footer-cta" href="/contact/">Request a quote <span aria-hidden="true">&rarr;</span></a>
+    </div>
+    <nav class="footer-col" aria-label="Company links">
+      <h4>Company</h4>
+      <a href="/">Home</a>
+      <a href="/about/">About us</a>
+      <a href="/capabilities/">Capabilities</a>
+      <a href="/quality/">Quality</a>
+      <a href="/why-us/">Why us</a>
+      <a href="/news/">News &amp; guides</a>
+      <a href="/careers/">Careers</a>
+    </nav>
+    <nav class="footer-col" aria-label="Products and resources">
+      <h4>Products</h4>
+      <a href="/products/">All products</a>
+      <a href="/products/kraft-paper/">Kraft paper</a>
+      <a href="/products/test-liner/">Test liner</a>
+      <a href="/products/corrugated-packaging/">Corrugated packaging</a>
+      <a href="/industries/">Industries</a>
+      <a href="/gallery/">Gallery</a>
+    </nav>
+    <div class="footer-contact">
+      <h4>Get in touch</h4>
+      <a href="https://maps.google.com/?q=31+KM+Lahore+Rd+Sheikhupura+Pakistan" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><span>31 KM Lahore Rd, Sheikhupura, Pakistan</span></a>
+      <a href="tel:+923294095098"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-3 2a15 15 0 0 0 6 6l2-3 5 2v4c0 1-1 2-2 2C10 20 4 14 3 5c0-1 1-2 2-2Z"/></svg><span>+92 329 4095098</span></a>
+      <a href="mailto:info@idealpaperpackaging.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><span>info@idealpaperpackaging.com</span></a>
+      <a href="https://wa.me/923294095098" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11.5a8.5 8.5 0 0 1-12.6 7.4L4 20l1.1-3.3A8.5 8.5 0 1 1 20 11.5Z"/></svg><span>WhatsApp enquiry</span></a>
+    </div>
+    <div class="copy">
+      <span>&copy; 2026 Ideal Fluting &amp; Craft Paper (Private) Limited. All rights reserved.</span>
+      <div class="copy-links">
+        <a href="/privacy-policy/">Privacy policy</a>
+        <a href="#top" class="back-top">Back to top &uarr;</a>
+      </div>
+    </div>
   </div>
 </footer>
 <script src="js/main.js"></script>
